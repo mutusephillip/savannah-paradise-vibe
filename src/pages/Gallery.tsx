@@ -1,10 +1,10 @@
 import { useState } from "react";
-import heroImage from "@/assets/hero image.jpg";
-import standardRoom from "@/assets/Standard room.jpg";
-import deluxeRoom from "@/assets/deluxe room.jpg";
-import suiteRoom from "@/assets/Superior room.jpg";
-import restaurantImage from "@/assets/dining-restaurant.png";
-import poolBarImage from "@/assets/verandot.png";
+import heroImage from "@/assets/hero_image.jpg";
+import standardRoom from "@/assets/standard_room.jpeg";
+import deluxeRoom from "@/assets/deluxe_room.jpg";
+import suiteRoom from "@/assets/superior_room.jpeg";
+import restaurantImage from "@/assets/dining_restaurant.jpeg";
+import poolBarImage from "@/assets/verandot.jpeg";
 
 const Gallery = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);

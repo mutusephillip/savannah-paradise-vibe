@@ -1,8 +1,8 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { UtensilsCrossed, Coffee, Wine, Presentation } from "lucide-react";
-import restaurantImage from "@/assets/dining-restaurant.png";
-import barImage from "@/assets/verandot.png";
-import conferenceImage from "@/assets/Reception lounge.png";
+import restaurantImage from "@/assets/dining_restaurant.jpeg";
+import barImage from "@/assets/verandot.jpeg";
+import conferenceImage from "@/assets/reception_lounge.jpeg";
 
 const Dining = () => {
   const dining = [
