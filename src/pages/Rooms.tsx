@@ -2,9 +2,9 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter, CardHeader } from "@/components/ui/card";
 import { Wifi, Tv, Coffee, Wind } from "lucide-react";
-import standardRoom from "@/assets/Standard room.jpg";
-import deluxeRoom from "@/assets/deluxe room.jpg";
-import suiteRoom from "@/assets/Superior room.jpg";
+import standardRoom from "@/assets/standard_room.jpeg";
+import deluxeRoom from "@/assets/deluxe_room.jpg";
+import suiteRoom from "@/assets/superior_room.jpeg";
 
 const Rooms = () => {
   const rooms = [
